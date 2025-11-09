@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MERA BANk MERI MARZI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="box">
+    <h2>Meri ATM Machine</h2>
+
+    <!-- Login ka page hai yai-->
+    <div id="login-screen">
+      <input id="account" placeholder="Account Number">
+      <input id="pin" type="password" placeholder="PIN">
+      <button id="loginBtn">Login karlo</button>
+      <p id="login-msg" class="error"></p>
+    </div>
+
+    <!-- Menu ka page hai yai -->
+    <div id="menu-screen" class="hidden">
+      <p id="welcome"></p>
+      <button onclick="showBalance()">Balance Check krlo</button>
+
+      <!-- Deposit ka hai -->
+      <h3>Deposit karo yha se</h3>
+      <input id="deposit-amount" type="number" placeholder="Enter deposit amount">
+      <button onclick="deposit()">Deposit karlo</button>
+
+      <!-- Withdraw Section -->
+      <h3>Withdraw karo yha se</h3>
+      <input id="withdraw-amount" type="number" placeholder="Enter withdraw amount">
+      <button onclick="withdraw()">Withdraw karlo</button>
+
+      <button class="logout" onclick="logout()">Logout karlo</button>
+
+      <div id="output"></div>
+      <h3>Yai Rahi Transaction History</h3>
+      <div id="history"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

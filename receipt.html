@@ -1,0 +1,42 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECEIPT LELY APNI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="receipt">
+        <h2>ATM RECEIPT</h2>
+        <div id="details"></div>
+        <div class="line"></div>
+        <button onclick="window.print()">Print Receipt </button>
+        <p style="margin-top: 10px;">Thank You For Using ATM</p>
+    </div>
+
+
+
+    <script>
+
+
+
+        var tx = JSON.parse(localStorage.getItem("lastTransaction"));
+        if (tx) {
+            document.getElementById("details").innerHTML = `
+            <p><b> Transaction type : </b> ${tx.type}</p>
+            <p><b> Amount : </b> $${tx.amount}</p>
+            <p><b> Remaining Balance : </b> $${tx.balance}</p>
+            <p><b> Date & Time:</b> ${tx.date}</p>
+            `;
+        }else {
+            document.getElementById("details").innerHTML = "<p> No Transactionn Found.</p>";
+        }
+        
+    </script>
+
+</body>
+
+</html> -->
